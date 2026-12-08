@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#315a4c">
+  <meta name="description" content="問題パックを入れ替えて使える、オフライン対応の資格学習PWA">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icons/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+  <title>資格学習キット</title>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="ホーム"><span class="brand-mark" aria-hidden="true">学</span><span id="app-title">資格学習</span></a>
+    <button id="backup-button" class="button button-quiet" type="button">バックアップ</button>
+  </header>
+  <main id="app" tabindex="-1">
+    <p role="status" class="notice">読み込み中…</p>
+  </main>
+  <input id="restore-file" type="file" accept="application/json,.json" hidden>
+  <footer>学習データはこの端末のブラウザー内に保存されます。</footer>
+</body>
+</html>

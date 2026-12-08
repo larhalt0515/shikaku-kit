@@ -1,0 +1,14 @@
+{
+  "name": "資格学習キット・サンプル",
+  "short_name": "資格学習",
+  "description": "問題パックを入れ替えて使えるオフライン学習PWA",
+  "lang": "ja",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f6f1",
+  "theme_color": "#315a4c",
+  "icons": [
+    { "src": "./icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

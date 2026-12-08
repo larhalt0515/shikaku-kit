@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "packs": [
+    {
+      "packId": "sample-basics",
+      "packVersion": 1,
+      "path": "./packs/sample-basics.json"
+    }
+  ]
+}

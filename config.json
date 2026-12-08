@@ -1,0 +1,16 @@
+{
+  "appId": "study-kit",
+  "title": "資格学習キット・サンプル",
+  "packId": "sample-basics",
+  "packManifest": "./packs/manifest.json",
+  "subjects": [
+    { "id": "BAS", "name": "情報の基礎" },
+    { "id": "NET", "name": "ネットワーク" },
+    { "id": "DATA", "name": "データ活用" },
+    { "id": "SAFE", "name": "安全な利用" }
+  ],
+  "mockExam": {
+    "questionCount": 5,
+    "durationMinutes": 10
+  }
+}
